@@ -1,0 +1,6 @@
+{
+  "name": "DECODIFY: Cyber Breakpoint",
+  "description": "A modern 2D cyber-adventure platformer built with Phaser 3 and TypeScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
